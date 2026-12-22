@@ -15,14 +15,7 @@ export default ({ mode }: { mode: string }) => {
       // host: process.env.VITE_DEV_HOST || 'localhost',
       host: true,
       port: parseInt(process.env.VITE_DEV_PORT || '8080', 10),
-      https: {
-        cert: process.env.VITE_CERT_FILE
-          ? fs.readFileSync(process.env.VITE_CERT_FILE)
-          : undefined,
-        key: process.env.VITE_KEY_FILE
-          ? fs.readFileSync(process.env.VITE_KEY_FILE)
-          : undefined
-      }
+
     },
     build: {
       rollupOptions: {
